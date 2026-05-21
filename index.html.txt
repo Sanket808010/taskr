@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taskr</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>Taskr</h1>
+
+      <p class="tagline">
+        Organize tasks. Stay focused. Get things done.
+      </p>
+    </div>
+
+    <div class="todo-form">
+      <input
+        type="text"
+        id="todoInput"
+        placeholder="Enter a task..."
+      >
+
+      <button onclick="addTodo()">
+        Add Task
+      </button>
+    </div>
+
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search tasks..."
+      onkeyup="searchTodos()"
+    >
+
+    <ul id="todoList"></ul>
+
+    <div class="footer">
+      <h3>What does “Taskr” mean?</h3>
+
+      <p>
+        Taskr represents a fast and minimal productivity workspace
+        designed to help users manage daily tasks efficiently.
+      </p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
